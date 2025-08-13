@@ -1,0 +1,27 @@
+﻿@model StockApp.Entities.Product
+
+<div class="card text-light bg-black border-1 border-light" style="width: 24rem; margin: auto; margin-top: 50px; padding: 20px;">
+    <div class="card-body">
+        <h5 class="card-title">Edit Product</h5>
+        <h6 class="card-subtitle mb-2 text-muted">ID: @Model.Id</h6>
+
+        <form action="/Product/Edit/@Model.Id" method="post">
+            <div class="mb-3">
+                <label class="form-label">Name:</label>
+                <input type="text" name="name" value="@Model.Name" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Quantity:</label>
+                <input type="number" name="quantity" value="@Model.Quantity" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Category ID:</label>
+                <input type="number" name="categoryId" value="@Model.CategoryId" class="form-control" required />
+            </div>
+
+            <button type="submit" class="btn btn-outline-light w-100">Update Product</button>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,24 @@
+﻿<div class="card text-light bg-black border-1 border-light" style="width: 24rem; margin: auto; margin-top: 50px; padding: 20px;">
+    <div class="card-body">
+        <h5 class="card-title">Add New Product</h5>
+
+        <form method="post" action="/Product/Add">
+            <div class="mb-3">
+                <label class="form-label">Name:</label>
+                <input type="text" name="name" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Quantity:</label>
+                <input type="number" name="quantity" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Category:</label>
+                <input type="number" name="categoryId" class="form-control" required />
+            </div>
+
+            <button type="submit" class="btn btn-outline-light w-100">Add Product</button>
+        </form>
+    </div>
+</div>
